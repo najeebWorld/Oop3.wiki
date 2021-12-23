@@ -1,5 +1,4 @@
 # In this project we have 5 classes:
-### node, edges, DiGraph, GraphAlgo and main
 ______________________________________________________
 #### node
 the node has a (x,y,z) coordinance Id, Tag and Dictionaries.
