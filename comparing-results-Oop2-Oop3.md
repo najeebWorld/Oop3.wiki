@@ -1,18 +1,23 @@
-#### all the test were done on computer XXX make YYYY ZZZZZ
-<br> needs to be filled in
+all the test were done on a computer with windoew operating system.
+<br>prosesor= Intel(R) Core(TM) i7-10750H CPU @ 2.60GHz   2.59 GHz
+<br>and with 16GB of ram.
 
+______________
+<br>here are graphs showing the diference in the run time for the functions in java and python by the amount of nodes in the graph
+<br>the graph y axis is logromithic
+<br>and when ever we didnt run the fundtion or got a time out that will be shown with a gray bar.
 
-here are graph showing the diference in the run time for the function in java and python by the amount of nodes in the graph
-
-# 10 nodes
+_________________
 ![10 nodes](https://github.com/najeebWorld/Oop3/blob/main/10Nodes.png)
-# 100 nodes
+____________
 ![100 nodes](https://github.com/najeebWorld/Oop3/blob/main/100Nodes.png)
-# 1000 nodes
+______________
 ![1000 nodes](https://github.com/najeebWorld/Oop3/blob/main/1000Nodes.png)
-# 10000 nodes
+________________
 ![100000 nodes](https://github.com/najeebWorld/Oop3/blob/main/10000Nodes.png)
-# 100000 nodes
+_____________
 ![100000 nodes](https://github.com/najeebWorld/Oop3/blob/main/100000Nodes.png)
-### code used to make the bar charts
+____________
+<br>code used to make the bar charts
+_________________________________
 ![code](https://github.com/najeebWorld/Oop3/blob/main/code%20for%20bar.png)
