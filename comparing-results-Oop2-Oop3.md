@@ -18,6 +18,6 @@ ________________
 _____________
 ![100000 nodes](https://github.com/najeebWorld/Oop3/blob/main/100000Nodes.png)
 ____________
-<br>code used to make the bar charts
+<br>code used to make the bar charts this is for the chart of 100000 nodes
 _________________________________
 ![code](https://github.com/najeebWorld/Oop3/blob/main/code%20for%20bar.png)
