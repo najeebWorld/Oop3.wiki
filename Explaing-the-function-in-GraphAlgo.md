@@ -38,21 +38,18 @@ Finds the node that has the shortest distance to it's farthest node.
 ### TSP
 Finds the shortest path that visits all the nodes in the list
 <br>we will make a copy of the list.
-<br>we will create 2 dictionaries, 1 for the length the other for the list.
+<br>we will create 2 dictionaries, 1 for the length the other for the list
 <br>we will run dijesktra on all the nodes in the list.
 <br>each time we run dijesktra we will get a tuple with 2 dictionaries
-<br>we will enter these dictionaries into the dictionaries we created
-<br>we will find the pair of nodes in the list with the shortest distance
-<br>we will create a list and add the pair in, inorder,
-<br>and we wil create a variable to hold the distance.
-<br>we will take the pair out of the copy of the list.
-<br>while the copy of the list isn't empty
-<br>we will take the first value of the list and check if its better to add it in the beginning of the list of nodes or at the end.
-<br>we will check if its better in beginning or end by finding the distance in the dictiory
-<br>we will add the the list of nodes that represents the path to the respective side of the list.
-<br>and remove the nodes that we added that were from the given list from the copy.
-<br>we will return the distance and the list
-<br>the run time is O(k*|v|^2) v=vertexes k=size of the list of nodes
+<br>we will enter these dictionaries into the dictionaries we created.
+<br>we will create a variable small and liist.
+<br>while the length of the copied list is bigger then 0 
+<br>we will find the shortest distance between the last node in the liist and the nodes that we havent visted yet.
+<br>if liist is empty we will check from te first node in the copied list to all othres.
+<br>as we find the shortest path we will update the liist to have the full path and update small to be the length of the path.
+<br>and we will make sure to remove from the copied list all the nodes we have beeen to.
+<br>we will then return the list and the length of the list
+<br>the run time is O(k^2*|v|^2) v=vertexes k=size of the list of nodes
 
 ### plot_graph
 Plots the graph.
